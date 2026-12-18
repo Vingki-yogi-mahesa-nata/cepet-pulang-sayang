@@ -23,7 +23,7 @@ const START_AT  = 13;   // posisi awal lagu pertama, detik
 
 // Daftar lagu. Ubah title, artist, src (file lagu), dur (detik), dan art (sampul: gradasi atau gambar).
 const TRACKS = [
-  { title: "Sempurna", artist: "Andra and the BackBone", dur: 42,  art: "url(assets/images/sempurna-1.jpg) center / cover",
+  { title: "Sempurna1", artist: "Andra and the BackBone", dur: 42,  art: "url(assets/images/sempurna-1.jpg) center / cover",
     src: "assets/music/Sempurna- Andra and the BackBone.mp3" },
   { title: "Merindukanmu", artist: " Dash Uciha",   dur: 185, art: "url(assets/images/Merindukanmu-2.jpg) center / cover",
     src: "assets/music/merindukanmu.mp3" },
